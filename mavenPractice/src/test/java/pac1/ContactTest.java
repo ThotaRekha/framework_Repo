@@ -13,4 +13,8 @@ public class ContactTest {
  public void createTest() {
 	 System.out.println("createTest");
  }
+ @Test
+ public void modifyTest() {
+	 System.out.println("modifyTest");
+ }
 }
