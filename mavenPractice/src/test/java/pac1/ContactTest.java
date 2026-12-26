@@ -17,4 +17,8 @@ public class ContactTest {
  public void modifyTest() {
 	 System.out.println("modifyTest");
  }
+ @Test
+ public void modifyTestng() {
+	 System.out.println("modifyTest");
+ }
 }
