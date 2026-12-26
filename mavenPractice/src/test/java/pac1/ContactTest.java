@@ -19,6 +19,15 @@ public class ContactTest {
  }
  @Test
  public void modifyTestng() {
-	 System.out.println("modifyTest");
+	 String browserValue = System.getProperty("browser");
+     String urlValue = System.getProperty("url");
+     String usernameValue = System.getProperty("userName");
+     String passwordValue = System.getProperty("password");
+
+     System.out.println(browserValue);
+     System.out.println(urlValue);
+     System.out.println(usernameValue);
+     System.out.println(passwordValue);
+     System.out.println("execute createContactTest");
  }
 }

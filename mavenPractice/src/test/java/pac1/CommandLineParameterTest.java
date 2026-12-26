@@ -36,4 +36,9 @@ public class CommandLineParameterTest {
     	System.out.println("execute modifyContactTest");
     
     }
+    @Test
+    public void modifyTest() {
+    	System.out.println("execute modifyContactTest");
+    
+    }
 }
